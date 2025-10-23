@@ -10,7 +10,7 @@ let books = [
 ];
 
 app.get("/", (req, res) => {
-  res.send("Welcome to the Book Management API!");
+  res.send("WServer is working");
 });
 
 app.get("/books", (req, res) => {
